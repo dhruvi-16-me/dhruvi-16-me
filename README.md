@@ -1,12 +1,31 @@
 <h1 align="center">Hi 👋, I'm Dhruvi Srivastava</h1>
-<h3 align="center">A passionate GenAI developer from India</h3>
+<h3 align="center">A passionate developer from India</h3>
 
-- 🔭 I’m currently working on **Docifly (AI automated document wallet)**
+## 🚀 About Me
 
-- 🌱 I’m currently learning **NLP and LLM models**
+- 🎓 B.Tech student  
 
-- 👯 I’m looking to collaborate on **NLP projects**
+- 💼 Intern at **CSIR-NPL**  
+  - Built a **Blockchain-integrated Digital Calibration Certificate (DCC) System**  
+  - Developed full-stack app using React.js and Node.js/Express  
+  - Implemented SHA-256 hashing, IPFS storage, and Ethereum smart contracts (Sepolia)  
 
+- 🌍 Open Source Contributor  
+  - Contributed to **Rocket.Chat**  
+  - Participated in GSSoC, SWOC, SSOC, and OSCI, contributing and helping others  
+
+- 🧠 Built **Converra** (GenAI project)  
+  - Developed a meeting intelligence system with speech-to-text and AI-based transcript analysis  
+  - Designed structured summaries: Key Points, Decisions, Action Items  
+  - Worked across React frontend, Firebase, and backend AI systems  
+
+- 📱 Experience with **Flutter** for building cross-platform applications  
+
+- 💻 Developer focused on **Generative AI, Blockchain, Web, and Flutter**  
+
+  
+
+- ⚡ Interested in building scalable, real-world, impact-driven systems  
 - 📫 How to reach me **dhruvisrivastava31@gmail.com**
 
 
